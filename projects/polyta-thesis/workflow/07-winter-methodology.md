@@ -127,3 +127,8 @@ These results will determine which elements of the proposed mechanisms are suppo
 3. Santo, K. P., and Sebastian, K. L. “Dynamics of loop formation in a semiflexible polymer.” *Physical Review E* **80**, 061801 (2009). https://doi.org/10.1103/PhysRevE.80.061801
 
 4. Toan, N. M., Morrison, G., Hyeon, C., and Thirumalai, D. “Kinetics of Loop Formation in Polymer Chains.” *The Journal of Physical Chemistry B* **112**, 6094–6106 (2008). https://doi.org/10.1021/jp076510y
+
+## Detailed research plans
+
+- [Stage 8 — Numerical and dynamical validation](08-methodological-validation.md), based on Ahmet Burak Yildirim’s methodological guidance.
+- [Stage 9 — Conformational mechanisms](09-conformational-mechanisms.md), hypotheses and controlled tests proposed by Kaibo Xu.
