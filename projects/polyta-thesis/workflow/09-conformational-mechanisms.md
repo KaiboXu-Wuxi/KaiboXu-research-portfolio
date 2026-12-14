@@ -63,11 +63,9 @@ Differences in subsequent relaxation or reaction probability will assess whether
 
 The normalized local coordinate is
 
-$$
-\chi =
-\frac{\theta-\theta_{\mathrm{folded}}}
-{\theta_{\mathrm{extended}}-\theta_{\mathrm{folded}}}.
-$$
+```math
+\chi=\frac{\theta-\theta_{\mathrm{folded}}}{\theta_{\mathrm{extended}}-\theta_{\mathrm{folded}}}
+```
 
 Reference angles will be determined from documented folded and extended configurations. Raw angles will be retained alongside χ for interpretation.
 
@@ -140,11 +138,9 @@ The existing force field will first be used to measure joint distributions of su
 
 Where sampling is sufficient, the analysis will estimate
 
-$$
-F(r_{AB},\chi)
-=
--k_{\mathrm B}T\ln P(r_{AB},\chi)+C.
-$$
+```math
+F(r_{AB},\chi)=-k_{\mathrm B}T\ln P(r_{AB},\chi)+C
+```
 
 The coordinate definitions and histogram measure will be documented. Equilibrium free-energy estimates will use stationary, adequately sampled trajectories.
 
