@@ -24,4 +24,4 @@ I applied volume-preserving step strains with positive, negative, and zero-strai
 
 This gives a mechanical baseline for testing whether reactive disulfide topology or Fe(III) coordination changes the lifetime of the stress response.
 
-[Next: Reactive-network comparison →](06-reactive-network-roadmap.md)
+[Next: Preliminary MD–KMC simulations →](06-reactive-network-roadmap.md)
