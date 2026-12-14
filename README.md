@@ -4,7 +4,7 @@ I am a master's student in Materials Science and Engineering at Northwestern Uni
 
 ## Project pages
 
-- [Poly(TA) thesis](projects/polyta-thesis/README.md) · coarse-grained model validation and a tabulated-force example
+- [Poly(TA) thesis](projects/polyta-thesis/README.md) · coarse-grained force-field development, preliminary reactive simulations, and conformational mechanisms
 - [Digital Rheometer](projects/digital-rheometer/README.md) · stress relaxation, time–temperature superposition, and a synthetic example
 - [OSU CFRP capstone](projects/osu-cfrp-capstone/README.md) · lap shear results from the public poster
 
@@ -18,7 +18,7 @@ I am a master's student in Materials Science and Engineering at Northwestern Uni
 
 **Modeling decision.** For a side-chain distance with two preferred states, I used a tabulated double-well potential. Directly differentiating the sampled energy profile introduced artificial force spikes. I smoothed the energy before calculating forces, then checked that the coarse-grained trajectory sampled both distance states. Agreement was stronger for bond lengths than for some angle populations.
 
-**Current direction.** I am extending the model to ring-opened chains and developing an MD–kinetic Monte Carlo workflow for topology changes. The effects of iron(III) coordination on network stability and relaxation are research questions for that extension.
+**Current direction.** I have extended the model to linear-chain bulk systems and developed a Python MD–kinetic Monte Carlo prototype that supports interchain disulfide exchange, ring closure, and ring opening. I have tested reaction-rate sensitivity, numerical integration, preliminary stress relaxation, and Fe(III)-mediated bridging. My winter research focuses on validating molecular and reaction timescales and testing how segment conformation influences ring–chain conversion.
 
 ## 2. Digital Rheometer for Dynamic Polymer Networks
 
