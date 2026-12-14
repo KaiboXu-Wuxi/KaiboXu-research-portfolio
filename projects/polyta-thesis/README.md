@@ -19,8 +19,9 @@ I developed the seven-bead force field, validated bonded geometry and bulk nonbo
 | [4. Linear chains and bulk relaxation](workflow/04-linear-chains-and-bulk.md) | Chain construction, packing, density, and conformational relaxation | Initial bulk characterization completed |
 | [5. Transient contacts and mechanical baseline](workflow/05-contacts-and-mechanical-baseline.md) | Site contacts, chain-pair associations, and fixed-topology stress relaxation | Baseline established |
 | [6. Preliminary MD–KMC simulations](workflow/06-reactive-network-roadmap.md) | Ring–chain reactions, rate sensitivity, mechanical comparisons, Fe bridging, and timestep screening | Preliminary studies completed |
-| [7. Winter methodology and validation](workflow/07-winter-methodology.md) | Timestep, chain relaxation, and reaction timescales following Ahmet’s guidance | Winter research plan |
-| [8. Conformational mechanisms](workflow/08-conformational-mechanisms.md) | Post-opening relaxation, first ring closure, and bending–attraction competition | Proposed mechanisms and validation plan |
+| [7. Winter research overview](workflow/07-winter-methodology.md) | Overall winter plan, methodological priorities, and proposed conformational mechanisms | Winter research overview |
+| [8. Numerical and dynamical validation](workflow/08-methodological-validation.md) | Timestep and bead-mass tests, whole-chain relaxation, and reaction-timescale validation following Ahmet Burak Yildirim’s guidance | Planned methodology and benchmarks |
+| [9. Conformational mechanisms](workflow/09-conformational-mechanisms.md) | Hypotheses proposed by Kaibo Xu concerning post-opening relaxation, local confinement, segment-length-dependent closure, and bending–attraction competition | Initial hypotheses awaiting winter validation |
 
 ## Current model and findings
 
